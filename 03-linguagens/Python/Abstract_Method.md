@@ -1,0 +1,2 @@
+Use @abstractmethod só para métodos que não têm implementação sensata na classe pai — coisas que cada fase precisa definir do zero, sem lógica compartilhada.
+Para métodos com lógica comum que você quer que rode sempre (mesmo que a subclasse adicione mais coisa em cima), defina normal, sem abstractmethod. A subclasse pode sobrescrever e chamar super() se quiser estender — mas não é obrigada, e o comportamento base não desaparece por acidente.
